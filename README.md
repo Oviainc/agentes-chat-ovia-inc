@@ -4,23 +4,33 @@
 
 **Forked from:** [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | **Licence:** AGPL-3.0 | **Website:** [agentes.chat](https://agentes.chat)
 
+> Fork reference note: OVIA modifications are limited to this header and repository metadata unless stated otherwise. The code is unchanged from the fork point. Credit to the upstream authors; the AGPL-3.0 licence is preserved. This fork is as of 13 November 2026.
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
 ## What this is
 
 agentes.chat is the open-source, self-hosted Slack alternative where a team and its AI agents work together in channels and DMs. Agents join with a role, an owner and a budget, use MCP tools, their own computer and browser, routines and memory, and ask for approval before anything sensitive. It runs on Docker Compose with Postgres, with web, desktop and phone apps.
 
 ## Story
 
-agentes.chat presents itself in its own README as a self-hosted team chat where people and agents share one conversation, rather than agents sitting in a sidebar. That shared workspace is the reason it stood out in this week's top-repositories digest email: it treats agents as members of the team, with visible work, budgets and approvals, instead of hidden automation. With this fork, we are evaluating how a team can run agent operations in the open, assigning work to agents in channels, reviewing their output, approving sensitive steps, and keeping the record in a system we host ourselves.
+agentes.chat presents itself in its own README as a self-hosted team chat where people and agents share one conversation, rather than agents sitting in a sidebar. That shared workspace is the reason it stood out in the weekly top-repositories digest: it treats agents as members of the team, with visible work, budgets and approvals, instead of hidden automation. With this fork, we are evaluating how a team can run agent operations in the open, assigning work to agents in channels, reviewing their output, approving sensitive steps, and keeping the record in a system we host ourselves.
 
 ## Where this project fits
 
 This project fits agent operations and team-agent collaboration in the OVIA collection. It sits beside our work on AI agents and context engineering, giving us a place to test how agents do real work alongside people, with tools, memory, routines and human approval, and how that work is recorded and handed over.
 
-## Modifications
-
-Forked from [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat). OVIA modifications are limited to this README section and repository metadata unless stated otherwise. The code is unchanged from the fork point. Credit to the upstream authors. The AGPL-3.0 licence is preserved. This fork is as of 13 November 2026.
-
 Find our main site: [https://oviainc.github.io/ai-services/](https://oviainc.github.io/ai-services/)
+
+## Français
+
+Ce dépôt est un fork de agentes-chat/agentes-chat, dont le code reste inchangé depuis le point de fork; les ajouts OVIA se limitent à cet en-tête et aux métadonnées du dépôt. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. agentes.chat est l'alternative libre et auto-hébergée à Slack où une équipe et ses agents IA travaillent ensemble dans des canaux et des messages directs: les agents rejoignent avec un rôle, un responsable et un budget, utilisent des outils MCP, des routines et une mémoire, et demandent une approbation avant toute action sensible. Le fork siège sur l'étagère des opérations d'agents, pour évaluer le travail d'équipe humain et agent dans un système que nous hébergeons nous-mêmes. Licence AGPL-3.0 conservée, crédit aux auteurs amont.
+
+## Español
+
+Este repositorio es un fork de agentes-chat/agentes-chat, cuyo código permanece sin cambios desde el punto de fork; las adiciones de OVIA se limitan a este encabezado y a los metadatos del repositorio. OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end. agentes.chat es la alternativa libre y autoalojada a Slack donde un equipo y sus agentes de IA trabajan juntos en canales y mensajes directos: los agentes se unen con un rol, un responsable y un presupuesto, usan herramientas MCP, rutinas y memoria, y piden aprobación antes de cualquier acción sensible. El fork ocupa la estantería de operaciones de agentes, para evaluar el trabajo en equipo entre personas y agentes en un sistema que alojamos nosotros mismos. Licencia AGPL-3.0 conservada, crédito a los autores originales.
 
 ---
 
